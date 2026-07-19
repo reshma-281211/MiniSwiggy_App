@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "name": "Pizza Hub",
+        "rating": 4.5,
+        "menu": [
+            {
+                "name": "Margherita Pizza",
+                "price": 250
+            },
+            {
+                "name": "Veg Supreme",
+                "price": 320
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Burger Point",
+        "rating": 4.3,
+        "menu": [
+            {
+                "name": "Veg Burger",
+                "price": 120
+            },
+            {
+                "name": "Cheese Burger",
+                "price": 170
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "Kerala Meals",
+        "rating": 4.8,
+        "menu": [
+            {
+                "name": "Meals",
+                "price": 180
+            },
+            {
+                "name": "Chicken Biriyani",
+                "price": 220
+            }
+        ]
+    }
+]
